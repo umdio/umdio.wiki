@@ -1,0 +1,5 @@
+- [Academic Catalog](https://academiccatalog.umd.edu/) - contains a comprehensive list of all programs, colleges, depts, majors, minors, and literally everything else
+- [List of Colleges/Schools](https://www.admissions.umd.edu/explore/colleges-and-schools)
+- [LEP Majors](https://admissions.umd.edu/explore/majors/limited-enrollment-programs) - ([Here too](https://www.lep.umd.edu/#Students-directly-admitted-to-LEP-major-upon-freshman-admission))
+- [List of Majors](https://admissions.umd.edu/explore/majors) (*not currently used, but this might be easier to scrape than the current page*)
+- [List of Programs](https://gradschool.umd.edu/admissions/programs-a-to-z)
